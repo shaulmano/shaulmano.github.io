@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shaul Mano | QA Manager & Program Management Leader</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:         #0d1117;
+      --navy2:        #161b22;
+      --slate:        #1c2430;
+      --card:         #1a2233;
+      --accent:       #58a6ff;
+      --accent-light: #79b8ff;
+      --text:         #e6edf3;
+      --muted:        #8b949e;
+      --border:       #30363d;
+      --bg:           #161b22;
+      --white:        #e6edf3;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: var(--navy);
+      line-height: 1.65;
+    }
+
+    /* ─── NAV ─────────────────────────────────── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 48px;
+      height: 60px;
+    }
+
+    .nav-brand {
+      color: var(--white);
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: .5px;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: rgba(255,255,255,.75);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: .4px;
+      text-transform: uppercase;
+      transition: color .2s;
+    }
+
+    .nav-links a:hover { color: var(--white); }
+
+    /* ─── HERO ────────────────────────────────── */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--slate) 100%);
+      color: var(--white);
+      padding: 96px 48px 80px;
+    }
+
+    .hero-inner {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .hero-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent-light);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(36px, 5vw, 56px);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+
+    .hero-title {
+      font-size: 17px;
+      font-weight: 400;
+      color: rgba(255,255,255,.8);
+      margin-bottom: 32px;
+      max-width: 640px;
+      line-height: 1.6;
+    }
+
+    .hero-meta {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: rgba(255,255,255,.65);
+      margin-bottom: 40px;
+    }
+
+    .hero-meta span { display: flex; align-items: center; gap: 6px; }
+
+    .hero-cta {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--white);
+      text-decoration: none;
+      padding: 13px 28px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .5px;
+      border-radius: 3px;
+      transition: background .2s;
+    }
+
+    .hero-cta:hover { background: var(--accent-light); }
+
+    /* ─── METRICS ─────────────────────────────── */
+    .metrics {
+      background: var(--accent);
+      padding: 40px 48px;
+    }
+
+    .metrics-grid {
+      max-width: 900px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      text-align: center;
+    }
+
+    .metric-value {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .metric-label {
+      font-size: 12px;
+      font-weight: 500;
+      color: rgba(255,255,255,.8);
+      text-transform: uppercase;
+      letter-spacing: .8px;
+    }
+
+    /* ─── SECTIONS ────────────────────────────── */
+    section { padding: 80px 48px; }
+
+    section:nth-child(even) { background: var(--bg); }
+
+    .section-inner { max-width: 900px; margin: 0 auto; }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 30px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 40px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    /* ─── ABOUT ───────────────────────────────── */
+    .about-text {
+      font-size: 16px;
+      color: var(--text);
+      max-width: 760px;
+      line-height: 1.8;
+    }
+
+    .about-text p + p { margin-top: 16px; }
+
+    /* ─── EXPERIENCE ──────────────────────────── */
+    .timeline { position: relative; }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 6px;
+      bottom: 0;
+      width: 2px;
+      background: var(--border);
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-left: 32px;
+      margin-bottom: 52px;
+    }
+
+    .timeline-item:last-child { margin-bottom: 0; }
+
+    .timeline-dot {
+      position: absolute;
+      left: -5px;
+      top: 6px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2px solid var(--navy);
+      box-shadow: 0 0 0 2px var(--accent);
+    }
+
+    .timeline-company {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .timeline-role {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .timeline-period {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .timeline-achievements {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .timeline-achievements li {
+      font-size: 14px;
+      color: #8b949e;
+      padding-left: 16px;
+      position: relative;
+      line-height: 1.6;
+    }
+
+    .timeline-achievements li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    /* ─── SKILLS ──────────────────────────────── */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .skill-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      padding: 24px;
+      border-radius: 2px;
+    }
+
+    .skill-card h4 {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .skill-tag {
+      background: var(--navy);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 2px;
+      border: 1px solid var(--border);
+    }
+
+    /* ─── PROJECTS ───────────────────────────── */
+    .projects-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 40px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .projects-header .section-title { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+
+    .github-profile-link {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .3px;
+      transition: color .2s;
+    }
+
+    .github-profile-link:hover { color: var(--accent-light); }
+    .github-profile-link svg { width: 16px; height: 16px; fill: currentColor; }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: border-color .2s;
+    }
+
+    .project-card:hover { border-color: var(--accent); }
+
+    .project-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .project-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .project-name:hover { color: var(--accent-light); text-decoration: underline; }
+
+    .project-link-icon { color: var(--muted); flex-shrink: 0; }
+    .project-link-icon svg { width: 14px; height: 14px; fill: currentColor; }
+
+    .project-description {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.6;
+      flex: 1;
+    }
+
+    .project-meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .project-lang {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 500;
+    }
+
+    .lang-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .lang-python { background: #3572A5; }
+
+    /* ─── CERTIFICATIONS ──────────────────────── */
+    .certs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .cert-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 20px 24px;
+      border-radius: 2px;
+    }
+
+    .cert-icon {
+      width: 36px;
+      height: 36px;
+      background: var(--accent);
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .cert-icon svg { width: 18px; height: 18px; fill: var(--white); }
+
+    .cert-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    /* ─── EDUCATION ───────────────────────────── */
+    .edu-list { display: flex; flex-direction: column; gap: 20px; }
+
+    .edu-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 20px 24px;
+    }
+
+    .edu-school {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .edu-degree {
+      font-size: 14px;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .edu-period {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* ─── CONTACT ─────────────────────────────── */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .contact-intro {
+      font-size: 15px;
+      color: var(--text);
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+
+    .contact-items { display: flex; flex-direction: column; gap: 16px; }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 500;
+      transition: color .2s;
+    }
+
+    .contact-item:hover { color: var(--accent); }
+
+    .contact-icon {
+      width: 38px;
+      height: 38px;
+      background: var(--slate);
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-icon svg { width: 16px; height: 16px; fill: var(--white); }
+
+    .contact-cta-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 36px;
+      color: var(--white);
+      border-radius: 2px;
+    }
+
+    .contact-cta-box h3 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .contact-cta-box p {
+      font-size: 14px;
+      color: rgba(255,255,255,.75);
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+
+    .contact-cta-box a {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--white);
+      text-decoration: none;
+      padding: 11px 24px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 3px;
+      transition: background .2s;
+    }
+
+    .contact-cta-box a:hover { background: var(--accent-light); }
+
+    /* ─── FOOTER ──────────────────────────────── */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,.5);
+      text-align: center;
+      padding: 24px 48px;
+      font-size: 12px;
+    }
+
+    /* ─── RESPONSIVE ──────────────────────────── */
+    @media (max-width: 768px) {
+      nav { padding: 0 24px; }
+      .nav-links { display: none; }
+      .hero, section { padding: 56px 24px; }
+      .metrics { padding: 32px 24px; }
+      .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+      .skills-grid { grid-template-columns: 1fr; }
+      .certs-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-brand" href="#">Shaul Mano</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-inner">
+    <p class="hero-label">Professional Profile</p>
+    <h1>Shaul Mano</h1>
+    <p class="hero-title">QA Manager &amp; Program Management Leader with 25+ years building quality-first engineering cultures in B2B SaaS and cybersecurity.</p>
+    <div class="hero-meta">
+      <span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Rosh HaAyin, Israel
+      </span>
+      <span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><polyline points="16 2 12 6 8 2"/></svg>
+        Open to New Opportunities
+      </span>
+    </div>
+    <a class="hero-cta" href="#contact">Get in Touch</a>
+  </div>
+</header>
+
+<!-- METRICS -->
+<div class="metrics">
+  <div class="metrics-grid">
+    <div>
+      <div class="metric-value">25+</div>
+      <div class="metric-label">Years of Experience</div>
+    </div>
+    <div>
+      <div class="metric-value">35%</div>
+      <div class="metric-label">Defect Reduction Achieved</div>
+    </div>
+    <div>
+      <div class="metric-value">12</div>
+      <div class="metric-label">Team Members Led</div>
+    </div>
+    <div>
+      <div class="metric-value">4</div>
+      <div class="metric-label">Enterprise Companies</div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <p class="section-label">Professional Summary</p>
+    <h2 class="section-title">About Me</h2>
+    <div class="about-text">
+      <p>When enterprise software ships with defects, it costs companies millions in support hours, client trust, and engineering rework. I've spent 25+ years making sure it doesn't.</p>
+      <p>As a QA and Professional Services leader in B2B SaaS and cybersecurity — at Qmarkets, RSA Security, Symantec, and Promisec — I build the teams, processes, and pipelines that turn unstable releases into reliable ones.</p>
+      <p>At Qmarkets, I reduced post-release defects by 35%, scaled a global QA team from scratch, and served as the primary technical escalation point for enterprise clients across multiple continents — all while driving Agile execution as a Certified Scrum Master.</p>
+      <p>I'm currently exploring full-time roles as a <strong>QA Manager</strong>, <strong>Head of QA</strong>, or <strong>Senior Delivery / Program Manager</strong>. If your team needs someone who builds quality into the product — not just tests at the end — let's connect.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-inner">
+    <p class="section-label">Career History</p>
+    <h2 class="section-title">Experience</h2>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <p class="timeline-company">Qmarkets &mdash; Enterprise Idea &amp; Innovation Management</p>
+        <h3 class="timeline-role">Head of QA and Professional Services</h3>
+        <p class="timeline-period">February 2020 &ndash; January 2026 &middot; 6 years &middot; Rosh HaAyin, Israel</p>
+        <ul class="timeline-achievements">
+          <li>Reduced post-release defects by 35% by implementing cross-departmental quality gates and rigorous end-to-end QA strategies, resulting in measurable stability improvements across all enterprise client deployments.</li>
+          <li>Built and scaled a global QA team of 7 by establishing Agile/Scrum execution frameworks and structured growth paths, resulting in stabilized release cycles and faster time-to-market.</li>
+          <li>Architected CI/CD pipelines (Jenkins) by expanding automation coverage and eliminating manual bottlenecks, resulting in faster, higher-confidence production deployments.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <p class="timeline-company">Qmarkets</p>
+        <h3 class="timeline-role">QA Manager</h3>
+        <p class="timeline-period">April 2018 &ndash; February 2020 &middot; 1 year 11 months &middot; Rosh HaAyin, Israel</p>
+        <ul class="timeline-achievements">
+          <li>Established QA foundations for a SaaS innovation platform by defining test strategies, quality gates, and SDLC checkpoints across the full development lifecycle.</li>
+          <li>Owned release management coordination by aligning R&amp;D, Product, and Support on release criteria and hotfix processes, resulting in zero critical-release failures during tenure.</li>
+          <li>Introduced automated testing frameworks by integrating tools into the existing CI/CD pipeline, reducing regression cycle time and expanding test coverage.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <p class="timeline-company">Promisec</p>
+        <h3 class="timeline-role">QA Manager</h3>
+        <p class="timeline-period">July 2012 &ndash; January 2018 &middot; 5 years 7 months &middot; Airport City, Israel</p>
+        <ul class="timeline-achievements">
+          <li>Transformed QA from a manual-only function to a fully automated testing framework by evaluating, selecting, and implementing automation tools for both on-premise and web-based security products.</li>
+          <li>Directed a team of 5 across two product lines (INNERSpace &amp; PEMC) by orchestrating complex release plans and cross-team coordination, resulting in consistent on-time delivery.</li>
+          <li>Served as the technical bridge between R&amp;D, Product, and Support by structuring release communication processes, resulting in reduced cross-team friction and faster issue resolution.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <p class="timeline-company">RSA Security</p>
+        <h3 class="timeline-role">QA Team Leader</h3>
+        <p class="timeline-period">2008 &ndash; July 2012 &middot; 4 years</p>
+        <ul class="timeline-achievements">
+          <li>Piloted Scrum methodology across a QA team of 12 (including 7 offshore) by leading RSA's first Agile QA implementation as Scrum Master, resulting in the framework being adopted organization-wide.</li>
+          <li>Owned end-to-end release and hotfix management by coordinating with R&amp;D, Product, and Program teams across multiple active release branches.</li>
+          <li>Delivered executive-level release status reporting by translating raw test cycle data into actionable KPIs, resulting in improved visibility and faster leadership decision-making.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <p class="timeline-company">Symantec</p>
+        <h3 class="timeline-role">QA Team Leader</h3>
+        <p class="timeline-period">November 2001 &ndash; January 2008 &middot; 6 years 3 months</p>
+        <ul class="timeline-achievements">
+          <li>Led acceptance, regression, and functionality testing for enterprise security products by managing a team of 4 and coordinating with offshore QA in India.</li>
+          <li>Established a stable testing infrastructure and SE demo environment by designing and implementing new testing frameworks from scratch.</li>
+          <li>Resolved customer-site defects in partnership with Support and R&amp;D by acting as the field QA escalation point, resulting in faster resolution times and improved client satisfaction.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <p class="timeline-company">Veritas Technologies LLC</p>
+        <h3 class="timeline-role">QA Engineer</h3>
+        <p class="timeline-period">January 2000 &ndash; October 2001 &middot; 1 year 10 months</p>
+        <ul class="timeline-achievements">
+          <li>Validated enterprise software across complex multi-technology stacks (Oracle, SQL, SAP, .Net, J2EE) by writing and executing test plans across Windows, Unix, and Linux environments.</li>
+          <li>Built a reusable QA knowledge base by authoring test documentation and training materials, resulting in a scalable onboarding foundation for new team members.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-inner">
+    <p class="section-label">Core Competencies</p>
+    <h2 class="section-title">Skills &amp; Tools</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h4>Leadership &amp; Methodology</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">QA Leadership</span>
+          <span class="skill-tag">Agile / Scrum</span>
+          <span class="skill-tag">Program Management</span>
+          <span class="skill-tag">Release Management</span>
+          <span class="skill-tag">Cross-functional Delivery</span>
+          <span class="skill-tag">Global Team Management</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4>Engineering &amp; Automation</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">CI/CD</span>
+          <span class="skill-tag">Jenkins</span>
+          <span class="skill-tag">TeamCity</span>
+          <span class="skill-tag">Test Automation</span>
+          <span class="skill-tag">Java</span>
+          <span class="skill-tag">Python</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4>Tools &amp; Platforms</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">Jira</span>
+          <span class="skill-tag">Azure</span>
+          <span class="skill-tag">Monday.com</span>
+          <span class="skill-tag">Postman</span>
+          <span class="skill-tag">EazyBI</span>
+          <span class="skill-tag">MS Project</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-inner">
+    <div class="projects-header">
+      <div>
+        <p class="section-label">Open Source</p>
+        <h2 class="section-title">GitHub Projects</h2>
+      </div>
+      <a class="github-profile-link" href="https://github.com/shaulmano" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.21.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        View GitHub Profile
+      </a>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-card-top">
+          <a class="project-name" href="https://github.com/shaulmano/budget-app" target="_blank" rel="noopener noreferrer">budget-app</a>
+          <span class="project-link-icon">
+            <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+          </span>
+        </div>
+        <p class="project-description">A personal budget management application for tracking income and expenses.</p>
+        <div class="project-meta">
+          <span class="project-lang">
+            <span class="lang-dot lang-python"></span>
+            Python
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="section-inner">
+    <p class="section-label">Credentials</p>
+    <h2 class="section-title">Certifications</h2>
+    <div class="certs-grid">
+      <div class="cert-item">
+        <div class="cert-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2L3 7l1.63 9.27L12 22l7.37-5.73L21 7z"/></svg>
+        </div>
+        <div>
+          <p class="cert-name">ISTQB &mdash; Certified Tester</p>
+        </div>
+      </div>
+      <div class="cert-item">
+        <div class="cert-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2L3 7l1.63 9.27L12 22l7.37-5.73L21 7z"/></svg>
+        </div>
+        <div>
+          <p class="cert-name">Certified Scrum Master (CSM)</p>
+        </div>
+      </div>
+      <div class="cert-item">
+        <div class="cert-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2L3 7l1.63 9.27L12 22l7.37-5.73L21 7z"/></svg>
+        </div>
+        <div>
+          <p class="cert-name">Scrum Practitioner Course</p>
+        </div>
+      </div>
+      <div class="cert-item">
+        <div class="cert-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2L3 7l1.63 9.27L12 22l7.37-5.73L21 7z"/></svg>
+        </div>
+        <div>
+          <p class="cert-name">DBA 1 &mdash; Database Administration</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-inner">
+    <p class="section-label">Academic Background</p>
+    <h2 class="section-title">Education</h2>
+    <div class="edu-list">
+      <div class="edu-item">
+        <p class="edu-school">Tel Aviv College</p>
+        <p class="edu-degree">Bachelor's Degree in Computer Science</p>
+        <p class="edu-period">1998 &ndash; 2000</p>
+      </div>
+      <div class="edu-item">
+        <p class="edu-school">Automation.co.il &mdash; Gal Matalon</p>
+        <p class="edu-degree">Python Programming</p>
+        <p class="edu-period">2019</p>
+      </div>
+      <div class="edu-item">
+        <p class="edu-school">Automation.co.il &mdash; Gal Matalon</p>
+        <p class="edu-degree">Java Programming</p>
+        <p class="edu-period">2018</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <p class="section-label">Get in Touch</p>
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-grid">
+      <div>
+        <p class="contact-intro">I am currently open to full-time opportunities as a QA Manager, Head of QA, or Senior Delivery / Program Manager. Feel free to reach out directly.</p>
+        <div class="contact-items">
+          <a class="contact-item" href="mailto:shaul.mano@gmail.com">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6" fill="none" stroke="white" stroke-width="2"/></svg>
+            </div>
+            shaul.mano@gmail.com
+          </a>
+          <a class="contact-item" href="tel:+972524304747">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.81a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7 2 2 0 0 1 1.72 2.01z"/></svg>
+            </div>
+            052-4304747
+          </a>
+          <a class="contact-item" href="https://www.linkedin.com/in/shaul-mano-0a7a392/" target="_blank" rel="noopener noreferrer">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            LinkedIn Profile
+          </a>
+        </div>
+      </div>
+      <div class="contact-cta-box">
+        <h3>Open to New Opportunities</h3>
+        <p>If your organization needs a leader who builds quality into the product — not just tests at the end — I'd be glad to connect and explore how I can contribute.</p>
+        <a href="mailto:shaul.mano@gmail.com">Send a Message</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Shaul Mano. All rights reserved. &middot; Rosh HaAyin, Israel</p>
+</footer>
+
+</body>
+</html>
